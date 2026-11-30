@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INFO-MONA — Serviços e Comércio Informático</title>
+<meta name="description" content="INFO-MONA: serviços informáticos, marketing digital, trabalhos de fim de curso e formação. Uíge, Angola.">
+<link rel="icon" href="logo.jpg">
+<style>
+:root{--navy:#0b1f4d;--navy2:#143272;--orange:#f26a1b;--gold:#f5a623;--ink:#1c2333;--muted:#5a6478;--bg:#f6f8fc;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+header{background:var(--navy);color:var(--white);border-bottom:4px solid var(--orange)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px;max-width:1040px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:1.2rem;text-decoration:none}
+.brand img{width:48px;height:48px;border-radius:8px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+nav a{text-decoration:none;opacity:.9}
+nav a:hover{color:var(--gold);opacity:1}
+
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:var(--white);padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin-bottom:16px}
+.hero p{font-size:1.1rem;max-width:34em;color:#d8e0f2;margin-bottom:26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:8px;font-weight:700;text-decoration:none}
+.btn.pri{background:var(--orange);color:var(--white)}
+.btn.pri:hover{background:#d95a10}
+.btn.sec{border:2px solid var(--white);color:var(--white)}
+.btn.sec:hover{background:var(--white);color:var(--navy)}
+.hero .logo{justify-self:center}
+.hero .logo img{width:min(300px,70vw);border-radius:50%;border:6px solid var(--orange);background:#000}
+
+section{padding:56px 0}
+h2{font-size:1.8rem;color:var(--navy);margin-bottom:8px}
+h2::after{content:"";display:block;width:56px;height:4px;background:var(--orange);margin-top:8px;border-radius:2px}
+.lead{color:var(--muted);margin:14px 0 28px;max-width:46em}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:var(--white);border-radius:10px;padding:24px;border-top:4px solid var(--orange);box-shadow:0 2px 10px rgba(11,31,77,.08)}
+.card h3{color:var(--navy);margin-bottom:10px;font-size:1.15rem}
+.card ul{list-style:none}
+.card li{padding:4px 0 4px 20px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.85em;width:8px;height:8px;background:var(--orange);border-radius:2px}
+
+.band{background:var(--navy);color:var(--white)}
+.band h2{color:var(--white)}
+.mission{font-size:1.25rem;max-width:44em;font-style:italic;color:#e5ebf8;margin-top:20px;border-left:4px solid var(--orange);padding-left:18px}
+
+.ceo{display:grid;grid-template-columns:260px 1fr;gap:36px;align-items:start}
+.ceo img{width:100%;border-radius:12px;border:4px solid var(--navy)}
+.ceo h3{font-size:1.5rem;color:var(--navy)}
+.role{color:var(--orange);font-weight:600;margin-bottom:12px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:20px}
+.cols h4{color:var(--navy);margin-bottom:8px;border-bottom:2px solid var(--orange);display:inline-block}
+.cols ul{list-style:none}
+.cols li{padding:5px 0;font-size:.95rem}
+.cols li span{display:block;color:var(--muted);font-size:.85rem}
+
+.contact{background:var(--navy);color:var(--white);text-align:center}
+.contact h2{color:var(--white)}
+.contact h2::after{margin:8px auto 0}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:28px}
+.cgrid div{background:var(--navy2);border-radius:10px;padding:20px}
+.cgrid b{display:block;color:var(--gold);margin-bottom:4px}
+.cgrid a{text-decoration:none;word-break:break-all}
+.cgrid a:hover{text-decoration:underline}
+footer{background:#07142f;color:#9fb0d4;text-align:center;padding:18px;font-size:.9rem}
+
+@media(max-width:760px){
+ .hero .wrap,.ceo{grid-template-columns:1fr}
+ .ceo img{max-width:260px}
+ .top{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="top">
+  <a class="brand" href="#inicio"><img src="logo.jpg" alt="Logótipo INFO-MONA">INFO-MONA</a>
+  <nav aria-label="Principal">
+   <a href="#servicos">Serviços</a>
+   <a href="#sobre">Sobre nós</a>
+   <a href="#equipa">Fundador</a>
+   <a href="#contactos">Contactos</a>
+  </nav>
+ </div>
+</header>
+
+<main id="inicio">
+ <div class="hero">
+  <div class="wrap">
+   <div>
+    <h1>Soluções informáticas e digitais em que pode confiar</h1>
+    <p>Prestação de serviços e comércio na área da informática, marketing digital, trabalhos de fim de curso e formação. Conhecimento, tecnologia e soluções.</p>
+    <div class="btns">
+     <a class="btn pri" href="https://wa.me/244921335398">Fale connosco no WhatsApp</a>
+     <a class="btn sec" href="#servicos">Ver serviços</a>
+    </div>
+   </div>
+   <div class="logo"><img src="logo.jpg" alt="INFO-MONA"></div>
+  </div>
+ </div>
+
+ <section id="servicos">
+  <div class="wrap">
+   <h2>Os nossos serviços</h2>
+   <p class="lead">Tudo o que precisa para a sua máquina, o seu negócio e o seu percurso académico.</p>
+   <div class="grid">
+    <div class="card">
+     <h3>Serviços informáticos</h3>
+     <ul>
+      <li>Instalação e atualização de sistemas operativos</li>
+      <li>Drivers</li>
+      <li>Antivírus</li>
+      <li>Criação de lojas virtuais e blogs</li>
+      <li>Sistemas de gestão de stock</li>
+      <li>E muito mais</li>
+     </ul>
+    </div>
+    <div class="card">
+     <h3>Marketing digital</h3>
+     <ul>
+      <li>Gestão de redes sociais</li>
+      <li>Patrocínio de páginas</li>
+      <li>Identidade visual</li>
+      <li>Criação de conteúdo</li>
+     </ul>
+    </div>
+    <div class="card">
+     <h3>Trabalhos de fim de curso</h3>
+     <ul>
+      <li>Elaboração de trabalhos de fim de curso</li>
+      <li>Anteprojecto</li>
+      <li>Orientação personalizada</li>
+     </ul>
+    </div>
+    <div class="card">
+     <h3>Formação</h3>
+     <ul>
+      <li>Marketing digital</li>
+     </ul>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="sobre" class="band">
+  <div class="wrap">
+   <h2>Sobre a INFO-MONA</h2>
+   <p class="lead" style="color:#d8e0f2">A INFO-MONA é uma empresa de prestação de serviços informáticos e consultoria online, sediada no Uíge, Angola.</p>
+   <p class="mission"><b style="font-style:normal">Missão:</b> “Na INFO-MONA, a nossa missão é fornecer soluções inovadoras e confiáveis em serviços informáticos e consultoria online.”</p>
+  </div>
+ </section>
+
+ <section id="equipa">
+  <div class="wrap">
+   <h2>O fundador</h2>
+   <div class="ceo" style="margin-top:24px">
+    <img src="foto.jpg" alt="Nguinamau Alberto João Mamona">
+    <div>
+     <h3>Nguinamau Alberto João Mamona</h3>
+     <p class="role">CEO e Fundador · Finalista de Engenharia Informática</p>
+     <p>Experiência em tecnologia, marketing digital, comunicação institucional e coordenação de equipas, com foco em desenvolvimento de sistemas, bases de dados e suporte técnico.</p>
+     <div class="cols">
+      <div>
+       <h4>Percurso académico</h4>
+       <ul>
+        <li>Engenharia Informática<span>Instituto Superior Politécnico Privado do Uíge (ISPPU) · 2022 – Atual · Finalista do 4.º ano</span></li>
+        <li>Curso Médio de Informática<span>Instituto Médio Politécnico Manuel Quarta Punza do Uíge · 2017 – 2020</span></li>
+       </ul>
+       <h4 style="margin-top:16px">Formações</h4>
+       <ul>
+        <li>Marketing Digital e Vendas Online</li>
+        <li>Oratória e Comunicação Assertiva</li>
+        <li>Introdução à Cibersegurança</li>
+        <li>Análise de Dados (HP LIFE)</li>
+        <li>Liderança e Oratória</li>
+       </ul>
+      </div>
+      <div>
+       <h4>Experiência de trabalho</h4>
+       <ul>
+        <li>Técnico de Marketing Digital<span>2024 – Atual</span></li>
+        <li>Gestor de Redes Sociais<span>2022 – Atual</span></li>
+        <li>Gestor de Casa de Informática<span>3 anos</span></li>
+        <li>Coordenador de Comunicação, Imagem e Relações Públicas<span>Paróquia de São Filipe · 2022 – Atual</span></li>
+        <li>Coordenador do Departamento de Informação<span>8 anos</span></li>
+        <li>Director-Geral, Grupo Flauta Príncipe da Paz<span>5 anos</span></li>
+       </ul>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="contactos" class="contact">
+  <div class="wrap">
+   <h2>Contactos</h2>
+   <p style="margin-top:14px;color:#d8e0f2">Peça já o seu orçamento.</p>
+   <div class="cgrid">
+    <div><b>Telefone / WhatsApp</b><a href="tel:+244921335398">921 335 398</a><br><a href="tel:+244974730053">974 730 053</a></div>
+    <div><b>E-mail</b><a href="mailto:nagjm199@gmail.com">nagjm199@gmail.com</a></div>
+    <div><b>Facebook</b>INFO-MONAOficial</div>
+    <div><b>Localização</b>Uíge, Angola</div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>© INFO-MONA — Conhecimento · Tecnologia · Soluções</footer>
+</body>
+</html>
